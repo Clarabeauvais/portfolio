@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@400;500;600;700&family=Bonheur+Royale&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/burger.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Contact - Clara Beauvais</title>
+    <link rel="icon" type="image/x-icon" href="/imgs/logo.svg">
+</head>
+
+<body>
+    <header class="topbar">
+    <a href="index.html"> <img src="imgs/logo.svg" alt="logo" class="logo"> </a>
+    <button class="hamburger" id="menuBtn" aria-label="Åbn menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <nav class="nav-overlay" id="navOverlay">
+    <button class="close-btn" id="closeBtn" aria-label="Luk menu">&times;</button>
+    <ul class="nav-list">
+      <li class="nav-item">
+        <a href="index.html">
+          <span class="nav-title">HOME</span>
+          <span class="nav-sub">WELCOME</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="aboutme.html">
+          <span class="nav-title">ABOUT ME</span>
+          <span class="nav-sub">WHO AM I?</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="projects.html">
+          <span class="nav-title">PORTFOLIO</span>
+          <span class="nav-sub">PROJECTS</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a href="contact.html">
+          <span class="nav-title">CONTACT</span>
+          <span class="nav-sub">LET'S WORK TOGETHER</span>
+        </a>
+      </li>
+    </ul>
+    <div class="nav-footer">
+      <span class="nav-cb">CB</span>
+      <span class="nav-mmd">MULTIMEDIEDESIGN</span>
+      <span class="nav-26">2026</span>
+    </div>
+  </nav>
+
+  <main class="contact-main">
+
+    <section class="contact-titel">
+      <span class="lets-work">let's work</span>
+      <h1 class="side-titel">TOGETHER</h1>
+    </section>
+
+    <section class="contact-collage">
+      <img src="imgs/contact-foto.webp" alt="Clara Beauvais" class="contact-foto">
+      <span class="contact-dekor">CONTACT</span>
+    </section>
+
+   
+    <form class="contact-form">
+      <input type="text" id="navn" placeholder="NAME">
+      <input type="email" id="email" placeholder="EMAIL">
+      <input type="text" id="subject" placeholder="SUBJECT">
+      <textarea id="besked" placeholder="MESSAGE"></textarea>
+      <button type="submit" class="send-knap">SEND</button>
+    </form>
+
+    <section class="contact-bund">
+      <span class="contact-tact">TACT</span>
+      <div class="contact-info">
+        <p>clarabeauvais@hotmail.com</p>
+        <p>+45 29249015</p>
+        <p>123 Example Street</p>
+        <p>City, Country</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav">
+      <a href="index.html">HOME</a>
+      <a href="aboutme.html">ABOUT ME</a>
+      <a href="projects.html">PORTFOLIO</a>
+    </nav>
+  </footer>
+
+  <script src="js/burger.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
